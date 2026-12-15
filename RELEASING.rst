@@ -9,3 +9,17 @@ Here are the steps on how to make a new release.
    ``upstream``. This triggers the ``deploy`` workflow, which publishes to PyPI.
 5. Once the package is on PyPI, merge the PR using a merge commit (not squash),
    so the tagged commit stays part of ``master``'s history.
+
+Updating conda-forge sooner
+---------------------------
+
+Optionally, to get the conda-forge update sooner, open an issue on the
+`feedstock <https://github.com/conda-forge/pytest-replay-feedstock/issues/new>`__ with this title:
+
+.. code-block:: text
+
+    @conda-forge-admin, please update version
+
+The bot then opens the update PR. In either case, check whether the recipe's requirements
+(minimum Python, ``pytest`` and other dependencies) need updating to match ``pyproject.toml``
+before merging it.
